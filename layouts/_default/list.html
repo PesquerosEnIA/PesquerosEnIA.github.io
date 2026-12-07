@@ -1,0 +1,9 @@
+{{ define "main" }}{{ $l := site.Language.Lang }}
+<section class="cabecera"><div class="ancho"><h1>{{ .Title }}</h1>{{ with .Params.sub }}<p class="sub">{{ . }}</p>{{ end }}</div></section>
+<section class="bloque"><div class="ancho">
+{{ if eq .Section "cursos" }}
+  {{ partial "ruta.html" . }}
+  <div class="rejilla" style="margin-top:2.5rem">{{ range sort site.Data.cursos "orden" }}{{ partial "tarjeta-curso.html" . }}{{ end }}</div>
+{{ else }}{{ .Content }}{{ end }}
+</div></section>
+{{ end }}

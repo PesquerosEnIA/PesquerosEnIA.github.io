@@ -1,0 +1,5 @@
+{{ .EnableAllLanguages }}
+{{ $l := .Site.Language.Lang }}
+{{ range .Site.Data.cursos }}{{ $t := index . $l }}
+  {{ $.AddPage (dict "path" .id "title" $t.titulo "params" (dict "curso" .id "sub" $t.corto) "kind" "page") }}
+{{ end }}

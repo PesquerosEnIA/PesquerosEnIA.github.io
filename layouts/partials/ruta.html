@@ -1,0 +1,3 @@
+<ol class="ruta">{{ range sort site.Data.cursos "orden" }}{{ $t := index . site.Language.Lang }}
+  <li><a href="{{ printf "/cursos/%s/" .id | relLangURL }}"><span class="ruta__nodo n-{{ .ruta_nivel }}"></span><strong>{{ $t.titulo }}</strong><small>{{ $t.corto }}</small><em class="t-{{ .ruta_nivel }}">● {{ i18n (printf "nivel_%s" .ruta_nivel) }}</em></a></li>
+{{ end }}</ol>

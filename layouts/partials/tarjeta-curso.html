@@ -1,0 +1,11 @@
+{{ $c := . }}{{ $t := index $c site.Language.Lang }}
+<a class="curso" href="{{ printf "/cursos/%s/" $c.id | relLangURL }}">
+  <div class="curso__portada"><img src="{{ printf "img/ilu-%s.svg" $c.ilu | relURL }}" alt="" loading="lazy">
+    <span class="niveles">{{ range $c.niveles }}<i class="n-{{ . }}" title="{{ i18n (printf "nivel_%s" .) }}"></i>{{ end }}</span></div>
+  <div class="curso__cuerpo">
+    <p class="meta"><span class="chip">{{ $t.tipo }}</span>{{ $t.cuando }}</p>
+    <h3>{{ $t.titulo }}</h3><p>{{ $t.corto }}</p>
+    <p class="tags">{{ range $c.tags }}<span>{{ . }}</span>{{ end }}</p>
+    <span class="enlace">{{ i18n "ver_curso" }} →</span>
+  </div>
+</a>

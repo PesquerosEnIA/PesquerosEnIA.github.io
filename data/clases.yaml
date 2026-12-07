@@ -1,0 +1,16 @@
+listas:
+  - id: PLLp9AojDoLEc
+    es: Curso · IA aplicada a la producción pesquera (UTN FRCh)
+    en: "Course · AI applied to fisheries production (UTN FRCh)"
+  - id: PLKAH-N1Hr23Q
+    es: Tutoriales con notebooks
+    en: Notebook tutorials
+  - id: PLHgGgtRq9IVg
+    es: Charlas de la comunidad
+    en: Community talks
+videos:
+  - { id: h98KShgMTio, es: "Clase 6 · Machine learning y modelos predictivos", en: "Class 6 · Machine learning and predictive models" }
+  - { id: DgxBP6RyEws, es: "Clase 7 · Visión artificial: detección de parásitos en merluza", en: "Class 7 · Computer vision: parasite detection in hake" }
+  - { id: ojKE1RYXIH4, es: "Clase 8 · Optimización de operaciones y agentes de IA", en: "Class 8 · Operations optimisation and AI agents" }
+  - { id: L4bOael2awM, es: "Tutorial · ETL y APIs con datos pesqueros", en: "Tutorial · ETL and APIs with fisheries data" }
+  - { id: 1xCJWjEBk1g, es: "Charla · Hablemos de ingeniería pesquera", en: "Talk · Let's talk fisheries engineering" }

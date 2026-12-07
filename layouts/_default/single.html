@@ -1,0 +1,39 @@
+{{ define "main" }}{{ $l := site.Language.Lang }}
+<section class="cabecera"><div class="ancho"><h1>{{ .Title }}</h1>{{ with .Params.sub }}<p class="sub">{{ . }}</p>{{ end }}</div></section>
+<section class="bloque"><div class="ancho prosa">
+{{ if eq .Type "clases" }}
+  <div class="videos">{{ range site.Data.clases.videos }}{{ partial "video.html" . }}{{ end }}</div>
+  <h2>{{ i18n "abrir_lista" }}</h2>
+  <ul class="listas">{{ range site.Data.clases.listas }}<li><a href="https://www.youtube.com/playlist?list={{ .id }}">{{ index . $l }} ↗</a></li>{{ end }}</ul>
+  <p><a class="boton" href="{{ site.Params.youtube }}">{{ i18n "ver_canal" }}</a></p>
+{{ else if eq .Type "eventos" }}
+  <ol class="eventos">{{ range site.Data.eventos }}{{ $t := index . $l }}
+    <li class="evento evento--{{ .estado }}"><span class="chip">{{ i18n (cond (eq .estado "en_curso") "en_curso" "pasado") }}</span>
+      <time>{{ .desde }}{{ with .hasta }} → {{ . }}{{ end }}</time><h3>{{ $t.titulo }}</h3><p class="lugar">{{ .lugar }}</p><p>{{ $t.texto }}</p>
+      {{ with .enlace }}<a class="enlace" href="{{ . }}">{{ i18n "mas_info" }} ↗</a>{{ end }}</li>{{ end }}</ol>
+{{ else if eq .Type "comunidad" }}
+  <div class="pasos">
+    <div><h3>{{ i18n "participar_aprende" }}</h3><p>{{ i18n "participar_aprende_t" }}</p></div>
+    <div><h3>{{ i18n "participar_mejora" }}</h3><p>{{ i18n "participar_mejora_t" }}</p></div>
+    <div><h3>{{ i18n "participar_comparte" }}</h3><p>{{ i18n "participar_comparte_t" }}</p></div>
+  </div>
+  <p class="botones"><a class="boton" href="{{ site.Params.whatsapp }}">{{ i18n "unirse" }}</a><a class="boton boton--sec" href="{{ site.Params.github }}">GitHub</a><a class="boton boton--sec" href="{{ site.Params.linkedin }}">LinkedIn</a></p>
+  {{ .Content }}
+{{ else if eq .Type "sobre" }}
+  <p class="destacado">{{ i18n "sobre_texto" }}</p>
+  {{ .Content }}
+  <p>{{ i18n "fundada_por" }} <a href="{{ site.Params.fundador }}">Ariel Luján Giamportone</a>, {{ i18n "fundador_rol" }}.</p>
+{{ else if .Params.curso }}
+  {{ $c := index (where site.Data.cursos "id" .Params.curso) 0 }}{{ $t := index $c $l }}
+  <div class="curso-ficha">
+    <img src="{{ printf "img/ilu-%s.svg" $c.ilu | relURL }}" alt="">
+    <div><p class="meta"><span class="chip">{{ $t.tipo }}</span>{{ $t.cuando }} · {{- range $i, $n := $c.niveles -}}{{ if $i }} · {{ end }}<span class="t-{{ $n }}">{{ i18n (printf "nivel_%s" $n) }}</span>{{- end -}}</p>
+    <p class="destacado">{{ $t.resumen }}</p>
+    <p class="botones"><a class="boton" href="{{ $c.repo }}">{{ i18n "repo" }} ↗</a>{{ with $c.lista }}<a class="boton boton--sec" href="https://www.youtube.com/playlist?list={{ . }}">{{ i18n "abrir_lista" }} ↗</a>{{ end }}</p></div>
+  </div>
+  <h2>{{ i18n "modulos" }}</h2><ol class="modulos">{{ range $t.modulos }}<li>{{ . }}</li>{{ end }}</ol>
+  <h2>{{ i18n "para_quien" }}</h2><p>{{ $t.para }}</p>
+  <p class="tags">{{ range $c.tags }}<span>{{ . }}</span>{{ end }}</p>
+{{ else }}{{ .Content }}{{ end }}
+</div></section>
+{{ end }}

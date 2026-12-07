@@ -1,0 +1,7 @@
+<header class="nav"><div class="ancho nav__in">
+  <a class="marca" href="{{ "/" | relLangURL }}"><img src="{{ "img/emblema.png" | relURL }}" alt="" width="36" height="36"><span>Pesqueros en IA</span></a>
+  <nav class="nav__menu" aria-label="Principal">
+    {{ range slice "cursos" "clases" "eventos" "comunidad" "sobre" }}<a href="{{ printf "/%s/" . | relLangURL }}">{{ i18n . }}</a>{{ end }}
+    {{ range .Translations }}<a class="nav__idioma" href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">{{ .Language.Lang | upper }}</a>{{ end }}
+  </nav>
+</div></header>

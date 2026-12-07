@@ -1,0 +1,45 @@
+inicio: Home
+cursos: Courses
+clases: Classes
+eventos: Events
+comunidad: Community
+sobre: About
+lema: AI and data science for fisheries and aquaculture
+hero_texto: An open community of fisheries engineers, scientists and developers. We publish free courses, notebooks that run in Colab with nothing to install, and real cases from the Argentine Sea.
+ver_cursos: See the courses
+unirse: Join on WhatsApp
+cifra_cursos: open courses
+cifra_alumnos: students in the first UTN FRCh cohort
+cifra_paginas: pages of study manual
+cifra_libre: open code and material
+ruta_titulo: Where to start
+ruta_sub: A suggested path, from your first notebook to AI in fisheries production.
+cursos_sub: All the material is free and on GitHub. Pick by level.
+nivel_inicial: beginner
+nivel_intermedio: intermediate
+nivel_avanzado: advanced
+ver_curso: See the course
+repo: GitHub repository
+modulos: Contents
+para_quien: Who it is for
+abrir_lista: Open the playlist on YouTube
+clases_sub: The community's classes and tutorials, on YouTube.
+ver_canal: Go to the YouTube channel
+eventos_sub: Courses, congresses and talks the community takes part in.
+en_curso: Ongoing
+pasado: Past
+mas_info: More information
+comunidad_titulo: Join the community
+comunidad_texto: Learn with the notebooks, share data and cases, or suggest improvements. No previous experience needed.
+participar_aprende: Learn
+participar_aprende_t: Open any notebook in Colab and follow the courses at your own pace.
+participar_mejora: Improve
+participar_mejora_t: Open an issue if you find a mistake, or send a pull request with code, data or documentation.
+participar_comparte: Share
+participar_comparte_t: Pass the material on to anyone working in fisheries, aquaculture or marine sciences.
+sobre_texto: Pesqueros en IA was born to make artificial intelligence applied to fisheries accessible to everyone. The Argentine fishing industry faces its own challenges (a vast continental shelf, many commercial species and complex oceanography), and data science can help optimise catching and processing, anticipate how species behave and make more sustainable decisions.
+fundada_por: Founded by
+fundador_rol: fisheries engineer and lecturer at the Universidad Tecnológica Nacional
+datos_abiertos: Open data we use
+ilustraciones: The illustrations on this site are drawn in code.
+idioma_otro: Español

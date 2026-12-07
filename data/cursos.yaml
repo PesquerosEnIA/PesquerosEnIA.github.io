@@ -1,0 +1,94 @@
+# Una entrada por curso. Los textos van en es/en. nivel: inicial|intermedio|avanzado
+- id: alfabetizacion
+  ruta_nivel: inicial
+  orden: 1
+  repo: https://github.com/PesquerosEnIA/curso_alfabetizacion_CONIPE25
+  ilu: libro
+  niveles: [inicial]
+  tags: [Python, Jupyter, pandas, Matplotlib, scikit-learn]
+  es:
+    titulo: Alfabetización en ciencia de datos e IA para el sector pesquero
+    tipo: Curso abierto
+    cuando: CONIPE 2025
+    corto: Para empezar desde cero, de Python a los primeros modelos.
+    resumen: Manual de estudio y práctica de 170 páginas y 8 módulos, dictado como curso precongreso del IV CONIPE 2025 en la UTN Facultad Regional Chubut. Lleva de los fundamentos de Python al machine learning con datos y casos del sector.
+    modulos: [Introducción y contexto del sector, Fundamentos de Python, Manipulación de datos, Visualización, Introducción a la IA y el machine learning, Caso práctico integral, Ética y buenas prácticas, Recursos adicionales]
+    para: Ingenieros pesqueros, biólogos marinos, técnicos acuícolas y estudiantes sin experiencia previa en programación.
+  en:
+    titulo: Data science and AI literacy for the fishing sector
+    tipo: Open course
+    cuando: CONIPE 2025
+    corto: Start from zero, from Python to your first models.
+    resumen: A 170-page study and practice manual in 8 modules, taught as the pre-congress course of the 4th CONIPE 2025 at UTN Facultad Regional Chubut. It goes from Python basics to machine learning with data and cases from the sector.
+    modulos: [Introduction and sector context, Python fundamentals, Data wrangling, Visualisation, Introduction to AI and machine learning, End-to-end case study, Ethics and good practice, Further resources]
+    para: Fisheries engineers, marine biologists, aquaculture technicians and students with no programming background.
+- id: ml-dl
+  ruta_nivel: intermedio
+  orden: 2
+  repo: https://github.com/PesquerosEnIA/ML_DL_FisheriesEngineers
+  ilu: red
+  niveles: [intermedio, avanzado]
+  tags: [Python, scikit-learn, TensorFlow, Jupyter]
+  es:
+    titulo: Machine learning y deep learning para la ingeniería pesquera
+    tipo: Compendio abierto
+    cuando: En desarrollo
+    corto: Técnicas de ML y DL, cada una con un caso del sector.
+    resumen: Compendio de técnicas supervisadas, no supervisadas, deep learning y aprendizaje por refuerzo, cada una aplicada a un problema pesquero o acuícola, con datasets del sector y referencias a fuentes como el INIDEP.
+    modulos: [Clasificación supervisada (viabilidad acuícola, especies), Regresión, Clustering y reducción de dimensionalidad (segmentación de flota), Aprendizaje semisupervisado, Aprendizaje por refuerzo (cuotas sostenibles), Deep learning (series temporales y monitoreo satelital)]
+    para: Quien ya maneja Python y quiere aplicar machine learning a problemas del sector.
+  en:
+    titulo: Machine learning and deep learning for fisheries engineering
+    tipo: Open compendium
+    cuando: In progress
+    corto: ML and DL techniques, each with a case from the sector.
+    resumen: A compendium of supervised, unsupervised, deep and reinforcement learning techniques, each applied to a fisheries or aquaculture problem, with sector datasets and references to sources such as INIDEP.
+    modulos: [Supervised classification (aquaculture viability, species), Regression, Clustering and dimensionality reduction (fleet segmentation), Semi-supervised learning, Reinforcement learning (sustainable quotas), Deep learning (time series and satellite monitoring)]
+    para: Anyone comfortable with Python who wants to apply machine learning to the sector.
+- id: dl-bayesiano
+  ruta_nivel: avanzado
+  orden: 3
+  repo: https://github.com/PesquerosEnIA/curso-dl-bayesiano-pesquerias
+  ilu: bayes
+  niveles: [inicial, intermedio, avanzado]
+  tags: [Python, PyTorch, pgmpy, pandas, Jupyter]
+  es:
+    titulo: Deep learning y redes bayesianas para la sostenibilidad pesquera
+    tipo: Curso abierto
+    cuando: 10 semanas
+    corto: Causalidad e incertidumbre para decidir en la gestión pesquera.
+    resumen: Seis módulos y 19 notebooks, con ejercicios y un proyecto final, que van del análisis exploratorio a las redes bayesianas causales y las redes neuronales bayesianas para cuantificar la incertidumbre en la gestión pesquera.
+    modulos: [Introducción, Análisis exploratorio de datos, Redes bayesianas, Deep learning básico, Redes neuronales bayesianas, Proyecto final]
+    para: Estudiantes, investigadores y profesionales con Python básico; no hace falta saber machine learning.
+  en:
+    titulo: Deep learning and Bayesian networks for fisheries sustainability
+    tipo: Open course
+    cuando: 10 weeks
+    corto: Causality and uncertainty for fisheries management decisions.
+    resumen: Six modules and 19 notebooks, with exercises and a final project, going from exploratory analysis to causal Bayesian networks and Bayesian neural networks that quantify uncertainty in fisheries management.
+    modulos: [Introduction, Exploratory data analysis, Bayesian networks, Deep learning basics, Bayesian neural networks, Final project]
+    para: Students, researchers and professionals with basic Python; no machine learning background needed.
+- id: produccion
+  ruta_nivel: intermedio
+  orden: 4
+  repo: https://github.com/PesquerosEnIA/curso-ia-produccion-pesquera
+  ilu: barco
+  niveles: [inicial, intermedio, avanzado]
+  tags: [Python, Colab, pandas, scikit-learn, LLM]
+  lista: PLLp9AojDoLEc
+  es:
+    titulo: IA aplicada a la producción pesquera
+    tipo: Curso de extensión universitaria
+    cuando: 08/2026 – 05/2027
+    corto: Con la UTN Facultad Regional Chubut, para profesionales del sector.
+    resumen: Curso de extensión de 10 unidades en modalidad híbrida, con sede en Puerto Madryn, organizado con la UTN Facultad Regional Chubut. Su primera cohorte tiene 70 alumnos. Los notebooks funcionan en Colab sin instalar nada, en tres niveles, con casos reales como el monitoreo AIS, el VMS y la concentración de la renta.
+    modulos: [Estrategia y transformación digital en el sector pesquero, Fundamentos de IA y modelos de lenguaje, Prompting y diseño de asistentes de IA, Datos y sensores del dominio pesquero, Arquitectura de datos y big data en pesca, Machine learning y modelos predictivos, Visión artificial en plantas pesqueras, Optimización de operaciones y agentes de IA, Visualización y dashboards para decidir, Cierre y hoja de ruta]
+    para: Profesionales del sector pesquero y acuícola argentino (ingenieros, técnicos, científicos y operadores).
+  en:
+    titulo: AI applied to fisheries production
+    tipo: University extension course
+    cuando: 08/2026 – 05/2027
+    corto: With UTN Facultad Regional Chubut, for industry professionals.
+    resumen: A 10-unit hybrid extension course based in Puerto Madryn, run with UTN Facultad Regional Chubut. Its first cohort has 70 students. The notebooks run in Colab with nothing to install, at three levels, with real cases such as AIS monitoring, VMS and the concentration of fishing rent.
+    modulos: [Strategy and digital transformation in fisheries, AI and language model fundamentals, Prompting and AI assistant design, Data and sensors in fisheries, Data architecture and big data, Machine learning and predictive models, Computer vision in processing plants, Operations optimisation and AI agents, Visualisation and decision dashboards, Wrap-up and roadmap]
+    para: Professionals of the Argentine fishing and aquaculture sector (engineers, technicians, scientists and operators).

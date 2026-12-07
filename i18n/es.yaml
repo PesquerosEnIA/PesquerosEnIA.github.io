@@ -1,0 +1,45 @@
+inicio: Inicio
+cursos: Cursos
+clases: Clases
+eventos: Eventos
+comunidad: Comunidad
+sobre: Sobre
+lema: IA y ciencia de datos para la pesca y la acuicultura
+hero_texto: Una comunidad abierta de ingenieros pesqueros, científicos y desarrolladores. Publicamos cursos gratuitos, notebooks que funcionan en Colab sin instalar nada y casos reales del Mar Argentino.
+ver_cursos: Ver los cursos
+unirse: Unirse por WhatsApp
+cifra_cursos: cursos abiertos
+cifra_alumnos: alumnos en la primera cohorte de la UTN FRCh
+cifra_paginas: páginas de manual
+cifra_libre: código y material libres
+ruta_titulo: Por dónde empezar
+ruta_sub: Una ruta sugerida, del primer notebook al uso de la IA en la producción.
+cursos_sub: Todo el material es libre y está en GitHub. Elige por tu nivel.
+nivel_inicial: inicial
+nivel_intermedio: intermedio
+nivel_avanzado: avanzado
+ver_curso: Ver el curso
+repo: Repositorio en GitHub
+modulos: Contenido
+para_quien: Para quién es
+abrir_lista: Ver la lista en YouTube
+clases_sub: Las clases y los tutoriales de la comunidad, en YouTube.
+ver_canal: Ir al canal de YouTube
+eventos_sub: Cursos, congresos y charlas en los que participa la comunidad.
+en_curso: En curso
+pasado: Realizado
+mas_info: Más información
+comunidad_titulo: Súmate a la comunidad
+comunidad_texto: Aprende con los notebooks, comparte datos y casos, o propón mejoras. No hace falta experiencia previa.
+participar_aprende: Aprende
+participar_aprende_t: Abre cualquier notebook en Colab y sigue los cursos a tu ritmo.
+participar_mejora: Mejora
+participar_mejora_t: Abre un issue si encuentras un error o envía un pull request con código, datos o documentación.
+participar_comparte: Comparte
+participar_comparte_t: Pasa el material a quien trabaje en pesca, acuicultura o ciencias del mar.
+sobre_texto: Pesqueros en IA nació para democratizar el conocimiento de inteligencia artificial aplicada a la pesca. La industria pesquera argentina enfrenta desafíos propios (la extensión de la plataforma continental, la diversidad de especies comerciales y una oceanografía compleja) y la ciencia de datos puede ayudar a optimizar la captura y el procesamiento, anticipar el comportamiento de las especies y decidir con más sustentabilidad.
+fundada_por: Fundada por
+fundador_rol: ingeniero pesquero y docente de la Universidad Tecnológica Nacional
+datos_abiertos: Datos abiertos que usamos
+ilustraciones: Las ilustraciones de esta web están dibujadas en código.
+idioma_otro: English

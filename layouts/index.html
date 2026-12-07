@@ -1,0 +1,34 @@
+{{ define "main" }}{{ $l := site.Language.Lang }}
+<section class="hero"><div class="ancho hero__in">
+  <img class="hero__emblema" src="{{ "img/emblema.png" | relURL }}" alt="" width="260" height="251">
+  <div>
+    <h1>Pesqueros en IA</h1>
+    <p class="hero__lema">{{ i18n "lema" }}</p>
+    <p class="hero__texto">{{ i18n "hero_texto" }}</p>
+    <p class="botones"><a class="boton" href="{{ "/cursos/" | relLangURL }}">{{ i18n "ver_cursos" }}</a><a class="boton boton--sec" href="{{ site.Params.whatsapp }}">{{ i18n "unirse" }}</a></p>
+  </div>
+</div></section>
+<section class="cifras"><div class="ancho cifras__in">
+  <div><strong>4</strong><span>{{ i18n "cifra_cursos" }}</span></div>
+  <div><strong>70</strong><span>{{ i18n "cifra_alumnos" }}</span></div>
+  <div><strong>170</strong><span>{{ i18n "cifra_paginas" }}</span></div>
+  <div><strong>MIT · GPL</strong><span>{{ i18n "cifra_libre" }}</span></div>
+</div></section>
+<section class="bloque"><div class="ancho">
+  <h2>{{ i18n "ruta_titulo" }}</h2><p class="sub">{{ i18n "ruta_sub" }}</p>
+  {{ partial "ruta.html" . }}
+</div></section>
+<section class="bloque"><div class="ancho">
+  <h2>{{ i18n "cursos" }}</h2><p class="sub">{{ i18n "cursos_sub" }}</p>
+  <div class="rejilla">{{ range sort site.Data.cursos "orden" }}{{ partial "tarjeta-curso.html" . }}{{ end }}</div>
+</div></section>
+<section class="bloque"><div class="ancho">
+  <h2>{{ i18n "clases" }}</h2><p class="sub">{{ i18n "clases_sub" }}</p>
+  <div class="videos">{{ range first 3 site.Data.clases.videos }}{{ partial "video.html" . }}{{ end }}</div>
+  <p><a class="enlace" href="{{ "/clases/" | relLangURL }}">{{ i18n "clases" }} →</a></p>
+</div></section>
+<section class="bloque bloque--cta"><div class="ancho cta">
+  <div><h2>{{ i18n "comunidad_titulo" }}</h2><p>{{ i18n "comunidad_texto" }}</p></div>
+  <p class="botones"><a class="boton" href="{{ site.Params.whatsapp }}">{{ i18n "unirse" }}</a><a class="boton boton--sec" href="{{ site.Params.github }}">GitHub</a><a class="boton boton--sec" href="{{ site.Params.youtube }}">YouTube</a><a class="boton boton--sec" href="{{ site.Params.linkedin }}">LinkedIn</a></p>
+</div></section>
+{{ end }}

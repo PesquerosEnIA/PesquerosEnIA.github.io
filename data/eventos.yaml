@@ -1,0 +1,20 @@
+- desde: 2026-08
+  hasta: 2027-05
+  estado: en_curso
+  lugar: UTN Facultad Regional Chubut · Puerto Madryn e híbrido
+  es: { titulo: "Curso de extensión «IA aplicada a la producción pesquera»", texto: "Diez unidades con la UTN FRCh, primera cohorte de 70 alumnos. Las clases se publican en YouTube." }
+  en: { titulo: "Extension course “AI applied to fisheries production”", texto: "Ten units with UTN FRCh, first cohort of 70 students. Classes are published on YouTube." }
+  enlace: https://github.com/PesquerosEnIA/curso-ia-produccion-pesquera
+- desde: 2025-08-27
+  hasta: 2025-08-29
+  estado: pasado
+  lugar: UTN Facultad Regional Chubut · Puerto Madryn
+  es: { titulo: "IV Congreso Nacional de Ingeniería Pesquera (CONIPE 2025)", texto: "Participación como expositores y en las mesas redondas del 27 y el 28 de agosto." }
+  en: { titulo: "4th National Congress of Fisheries Engineering (CONIPE 2025)", texto: "Talks and round tables on 27 and 28 August." }
+- desde: 2025-08-19
+  hasta: 2025-08-29
+  estado: pasado
+  lugar: UTN Facultad Regional Chubut · Puerto Madryn
+  es: { titulo: "Curso precongreso «Alfabetización en ciencia de datos e IA»", texto: "Curso orientado a la pesca, la acuicultura y las ciencias del mar, con unos 15 asistentes. Su material es hoy el primer curso abierto de la comunidad." }
+  en: { titulo: "Pre-congress course “Data science and AI literacy”", texto: "A course for fisheries, aquaculture and marine sciences with about 15 attendees. Its material is now the community's first open course." }
+  enlace: https://github.com/PesquerosEnIA/curso_alfabetizacion_CONIPE25

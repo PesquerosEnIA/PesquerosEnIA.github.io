@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{{ site.Language.Lang }}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ if .IsHome }}{{ site.Title }} · {{ i18n "lema" }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.descripcion }}{{ end }}">
+<meta property="og:title" content="{{ .Title }}"><meta property="og:description" content="{{ site.Params.descripcion }}">
+<meta property="og:image" content="{{ "img/og.png" | absURL }}"><meta name="twitter:card" content="summary_large_image">
+{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">{{ end }}
+<link rel="icon" href="{{ "img/favicon.png" | relURL }}">
+{{ $css := resources.Get "css/main.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+</head>
+<body>
+{{ partial "nav.html" . }}
+<main id="contenido">{{ block "main" . }}{{ end }}</main>
+{{ partial "pie.html" . }}
+<script>
+document.querySelectorAll('[data-yt]').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');
+f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');b.replaceWith(f);}));
+</script>
+</body></html>

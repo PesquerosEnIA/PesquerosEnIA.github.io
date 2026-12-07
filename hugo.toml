@@ -1,0 +1,28 @@
+baseURL = "https://pesquerosenia.github.io/"
+defaultContentLanguage = "es"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[languages.es]
+  languageName = "Español"
+  weight = 1
+  title = "Pesqueros en IA"
+  [languages.es.params]
+    descripcion = "Comunidad abierta que aplica la inteligencia artificial y la ciencia de datos a la pesca y la acuicultura. Cursos gratuitos, notebooks en Colab y casos del Mar Argentino."
+[languages.en]
+  languageName = "English"
+  weight = 2
+  title = "Pesqueros en IA"
+  [languages.en.params]
+    descripcion = "An open community applying artificial intelligence and data science to fisheries and aquaculture. Free courses, Colab notebooks and cases from the Argentine Sea."
+
+[params]
+  github = "https://github.com/PesquerosEnIA"
+  youtube = "https://www.youtube.com/@pesquerosenIA"
+  linkedin = "https://www.linkedin.com/company/pesqueros-en-ia/"
+  whatsapp = "https://chat.whatsapp.com/EME9PBRXxJUJPrqnE451BL"
+  fundador = "https://arielgiamportone.github.io/"
+
+[markup.goldmark.renderer]
+  unsafe = true
